@@ -50,5 +50,10 @@ export default defineConfig({
       testMatch: 'os/inventory/**/*.spec.ts',
       use: { ...devices['Desktop Chrome'] },
     },
+    {
+      name: 'os-purchasing',
+      testMatch: 'os/purchasing/**/*.spec.ts',
+      use: { ...devices['Desktop Chrome'] },
+    },
   ],
 });

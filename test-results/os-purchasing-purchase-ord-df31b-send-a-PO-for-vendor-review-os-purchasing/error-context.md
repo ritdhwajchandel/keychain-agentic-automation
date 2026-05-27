@@ -1,0 +1,249 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: os/purchasing/purchase-order-journey.spec.ts >> @os @P0 @purchasing @po Purchase order management >> @P0 @PO-001 @e2e Create, edit, and send a PO for vendor review
+- Location: tests/os/purchasing/purchase-order-journey.spec.ts:61:3
+
+# Error details
+
+```
+Test timeout of 300000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - link "keychain-logo-full" [ref=e7] [cursor=pointer]:
+        - /url: /home/manufacturer
+        - img "keychain-logo-full" [ref=e8]
+      - navigation [ref=e10]:
+        - generic [ref=e12]:
+          - generic [ref=e14] [cursor=pointer]:
+            - generic [ref=e15]: Keychain OS
+            - img [ref=e17]
+          - list [ref=e20]:
+            - listitem [ref=e21]:
+              - link "Onboarding" [ref=e22] [cursor=pointer]:
+                - /url: /home/os/onboarding
+                - img [ref=e23]
+                - generic [ref=e26]: Onboarding
+            - listitem [ref=e27]:
+              - link "Keychain AI BETA" [ref=e28] [cursor=pointer]:
+                - /url: /home/erp/chat
+                - img [ref=e29]
+                - generic [ref=e32]:
+                  - text: Keychain AI
+                  - generic [ref=e33]: BETA
+            - listitem [ref=e34]:
+              - link "Traceability" [ref=e35] [cursor=pointer]:
+                - /url: /home/traceability
+                - img [ref=e36]
+                - generic [ref=e38]: Traceability
+            - listitem [ref=e39]:
+              - link "Workflows" [ref=e40] [cursor=pointer]:
+                - /url: /home/os/workflow
+                - img [ref=e41]
+                - generic [ref=e43]: Workflows
+            - listitem [ref=e44]:
+              - link "Purchasing" [ref=e45] [cursor=pointer]:
+                - /url: /home/purchase-orders
+                - img [ref=e46]
+                - generic [ref=e48]: Purchasing
+            - generic [ref=e49]:
+              - generic [ref=e50] [cursor=pointer]:
+                - img [ref=e51]
+                - generic [ref=e53]:
+                  - generic [ref=e54]: Inventory
+                  - img [ref=e56]
+              - generic [ref=e58]:
+                - link "Stock" [ref=e60] [cursor=pointer]:
+                  - /url: /home/inventory
+                  - generic [ref=e61]: Stock
+                - link "Allocation" [ref=e63] [cursor=pointer]:
+                  - /url: /home/inventory/allocation
+                  - generic [ref=e64]: Allocation
+            - generic [ref=e65]:
+              - generic [ref=e66] [cursor=pointer]:
+                - img [ref=e67]
+                - generic [ref=e69]:
+                  - generic [ref=e70]: Production
+                  - img [ref=e72]
+              - generic [ref=e74]:
+                - link "Dashboard" [ref=e76] [cursor=pointer]:
+                  - /url: /home/production/dashboard
+                  - generic [ref=e77]: Dashboard
+                - link "Production Plan" [ref=e79] [cursor=pointer]:
+                  - /url: /home/production/production-plan
+                  - generic [ref=e80]: Production Plan
+                - link "Work Orders" [ref=e82] [cursor=pointer]:
+                  - /url: /home/production/work-orders
+                  - generic [ref=e83]: Work Orders
+                - link "Sales Orders" [ref=e85] [cursor=pointer]:
+                  - /url: /home/production/sales-orders
+                  - generic [ref=e86]: Sales Orders
+                - link "Invoices" [ref=e88] [cursor=pointer]:
+                  - /url: /home/production/invoices
+                  - generic [ref=e89]: Invoices
+                - link "Dispatch" [ref=e91] [cursor=pointer]:
+                  - /url: /home/production/dispatch
+                  - generic [ref=e92]: Dispatch
+            - generic [ref=e93]:
+              - generic [ref=e94] [cursor=pointer]:
+                - img [ref=e95]
+                - generic [ref=e97]:
+                  - generic [ref=e98]: Food Safety
+                  - img [ref=e100]
+              - generic [ref=e102]:
+                - link "Dashboard" [ref=e104] [cursor=pointer]:
+                  - /url: /home/food-safety/dashboard
+                  - generic [ref=e105]: Dashboard
+                - link "Form Types" [ref=e107] [cursor=pointer]:
+                  - /url: /home/food-safety/forms
+                  - generic [ref=e108]: Form Types
+                - link "My Forms" [ref=e110] [cursor=pointer]:
+                  - /url: /home/food-safety/my-tasks
+                  - generic [ref=e111]: My Forms
+            - generic [ref=e112]:
+              - generic [ref=e113] [cursor=pointer]:
+                - img [ref=e114]
+                - generic [ref=e116]:
+                  - generic [ref=e117]: Items & SKUs
+                  - img [ref=e119]
+              - generic [ref=e121]:
+                - link "Inventory Items" [ref=e123] [cursor=pointer]:
+                  - /url: /home/items-and-sku/item-management
+                  - generic [ref=e124]: Inventory Items
+                - link "Product SKUs" [ref=e126] [cursor=pointer]:
+                  - /url: /home/items-and-sku/sku-management
+                  - generic [ref=e127]: Product SKUs
+                - link "Vendor Items" [ref=e129] [cursor=pointer]:
+                  - /url: /home/items-and-sku/vendor-items
+                  - generic [ref=e130]: Vendor Items
+                - link "Non Inventory Items" [ref=e132] [cursor=pointer]:
+                  - /url: /home/items-and-sku/non-inventory-items
+                  - generic [ref=e133]: Non Inventory Items
+                - link "Service Items" [ref=e135] [cursor=pointer]:
+                  - /url: /home/items-and-sku/service
+                  - generic [ref=e136]: Service Items
+            - listitem [ref=e137]:
+              - link "Documents" [ref=e138] [cursor=pointer]:
+                - /url: /home/documents
+                - img [ref=e139]
+                - generic [ref=e141]: Documents
+            - listitem [ref=e142]:
+              - link "Companies" [ref=e143] [cursor=pointer]:
+                - /url: /home/companies
+                - img [ref=e144]
+                - generic [ref=e147]: Companies
+            - listitem [ref=e148]:
+              - link "Users & Settings" [ref=e149] [cursor=pointer]:
+                - /url: /home/settings
+                - img [ref=e150]
+                - generic [ref=e152]: Users & Settings
+        - generic [ref=e154]:
+          - generic [ref=e156] [cursor=pointer]:
+            - generic [ref=e157]: External Vendor Portal
+            - img [ref=e159]
+          - list [ref=e163]:
+            - listitem [ref=e164]:
+              - link "Purchase Orders" [ref=e165] [cursor=pointer]:
+                - /url: /home/vendor-portal/purchase-orders
+                - img [ref=e166]
+                - generic [ref=e169]: Purchase Orders
+            - listitem [ref=e170]:
+              - link "Food Safety Forms" [ref=e171] [cursor=pointer]:
+                - /url: /home/food-safety/external-tasks
+                - img [ref=e172]
+                - generic [ref=e175]: Food Safety Forms
+            - listitem [ref=e176]:
+              - link "Product SKUs" [ref=e177] [cursor=pointer]:
+                - /url: /home/product-and-materials
+                - img [ref=e178]
+                - generic [ref=e180]: Product SKUs
+    - generic [ref=e181]:
+      - banner [ref=e183]:
+        - generic [ref=e185]:
+          - search [ref=e190]:
+            - searchbox "Search" [ref=e191]
+            - button "Submit the search query" [ref=e192] [cursor=pointer]:
+              - img [ref=e193]
+          - generic [ref=e196]:
+            - generic [ref=e197]:
+              - button "20391 143 Ave, Maple Ridge, BC V2X 1B1, Maple Ridge, British Columbia, CA, 19104" [ref=e202] [cursor=pointer]:
+                - generic [ref=e205]: 20391 143 Ave, Maple Ridge, BC V2X 1B1, Maple Ridge, British Columbia, CA, 19104
+                - img [ref=e206]
+              - button "4" [ref=e208] [cursor=pointer]:
+                - generic [ref=e209]:
+                  - img [ref=e210]
+                  - generic [ref=e214]: "4"
+            - button "Open user menu ua uat-test-os Maple Ridge Brands" [ref=e216] [cursor=pointer]:
+              - generic [ref=e218]: Open user menu
+              - generic [ref=e221]: ua
+              - generic [ref=e222]:
+                - generic [ref=e223]:
+                  - generic [ref=e224]: uat-test-os
+                  - generic [ref=e226]: Maple Ridge Brands
+                - img [ref=e227]
+      - main [ref=e229]:
+        - generic [ref=e230]:
+          - heading "Purchase Orders" [level=3] [ref=e232]
+          - tablist [ref=e235]:
+            - tab "Purchase Orders" [selected] [ref=e236] [cursor=pointer]:
+              - generic [ref=e237]: Purchase Orders
+          - generic [ref=e239]:
+            - generic [ref=e243]:
+              - img [ref=e245]
+              - textbox "Search purchase orders..." [ref=e248]
+            - generic [ref=e249]:
+              - button "Customer" [ref=e251] [cursor=pointer]:
+                - generic [ref=e252]:
+                  - text: Customer
+                  - img [ref=e253]
+              - button "Status" [ref=e256] [cursor=pointer]:
+                - generic [ref=e257]:
+                  - text: Status
+                  - img [ref=e258]
+              - button "Order Date" [ref=e261] [cursor=pointer]:
+                - generic [ref=e262]:
+                  - text: Order Date
+                  - img [ref=e263]
+              - button "Delivery Date" [ref=e266] [cursor=pointer]:
+                - generic [ref=e267]:
+                  - text: Delivery Date
+                  - img [ref=e268]
+          - table [ref=e273]:
+            - rowgroup [ref=e274]:
+              - row "Order Number Customer Status Order Date Delivery Date Total No. of Bills" [ref=e275]:
+                - columnheader "Order Number" [ref=e276]:
+                  - generic [ref=e279]: Order Number
+                - columnheader "Customer" [ref=e280]:
+                  - generic [ref=e283]: Customer
+                - columnheader "Status" [ref=e284]:
+                  - generic [ref=e287]: Status
+                - columnheader "Order Date" [ref=e288]:
+                  - generic [ref=e291]: Order Date
+                - columnheader "Delivery Date" [ref=e292]:
+                  - generic [ref=e295]: Delivery Date
+                - columnheader "Total" [ref=e296]:
+                  - generic [ref=e299]: Total
+                - columnheader "No. of Bills" [ref=e300]:
+                  - generic [ref=e303]: No. of Bills
+            - rowgroup [ref=e304]:
+              - row "No purchase orders found Try adjusting your filters or search criteria" [ref=e305]:
+                - cell "No purchase orders found Try adjusting your filters or search criteria" [ref=e306]:
+                  - generic [ref=e309]:
+                    - img [ref=e310]
+                    - generic [ref=e312]: No purchase orders found
+                    - generic [ref=e313]: Try adjusting your filters or search criteria
+  - alert [ref=e314]
+  - generic:
+    - region "Notifications"
+```
