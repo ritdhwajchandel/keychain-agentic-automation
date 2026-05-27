@@ -90,10 +90,14 @@ export class ApiRequestBuilder {
     const headers: Record<string, string> = {};
 
     // Step 1: Extract headers from CSV Headers column
-    // Format: "X-User-Id; X-Website; X-User-Type; X-Type-Id; X-Request-Id"
+    // Format: "X-User-Id*(R); X-Website*(R); X-User-Type(O); X-Type-Id*(R); X-Request-Id*(R)"
+    // The *(R) and (O) suffixes indicate required/optional metadata and must be stripped
     if (headersStr) {
       const headerNames = headersStr.split(';').map((h) => h.trim()).filter(Boolean);
-      for (const name of headerNames) {
+      for (const nameWithMetadata of headerNames) {
+        // Strip metadata suffixes: "X-User-Id*(R)" → "X-User-Id", "X-User-Type(O)" → "X-User-Type"
+        // Remove anything after and including '*' or '('
+        const name = nameWithMetadata.replace(/[\*\(].*$/, '').trim();
         const value = this.mapHeaderNameToValue(name);
         if (value) {
           headers[name] = value;
