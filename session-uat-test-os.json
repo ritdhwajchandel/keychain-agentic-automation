@@ -1,0 +1,187 @@
+{
+  "cookies": [
+    {
+      "name": "sRefreshToken",
+      "value": "bT%2BU3klKdYFDm0SXzi%2BTD2FOwIE4Nd92tsXl0CLwbYFZ7fdAcaNmjlsicS57M%2Ba2eTP2Wy0Q0Zl9W88wu1wnYLbTKpz%2FQ5i0eA5FoHdNCZxd3iVoZ6TwWPsutvAhptt%2FhhGuzze3%2BrqRRCd%2BhAu2NvSiXnRUQhIaVPxTUe3XaroTvZsG9s3ZvZmJjqvA7MfFLrwoL7d8nQPNsWZDltyHSiWHdZTkkk3QnjNIhG2s0QHJDnMfvvmW2j%2FW2GFei1ifaWMA0PCa67NC%2FbF0cIdS.2b3b07cbeef6beac1e2c72c552a42d4a0762ec87c7bdc0bab79e0571791fa789.V2",
+      "domain": "uat-os.keychain.com",
+      "path": "/auth/session/refresh",
+      "expires": 1785018947.713037,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sessionId",
+      "value": "39382998-af32-4818-8b73-8463ce322823",
+      "domain": "uat-os.keychain.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "kc_session",
+      "value": "eyJhbGciOiJIUzI1NiJ9.eyJzZXNzaW9uVHlwZSI6IkdVRVNUIiwiZXhwIjoxODExMzcwOTQ1fQ.WWrnjYahBJmf4Xz3BAxFaRQDEPDflI5AXrPC6J4FN4Q",
+      "domain": ".keychain.com",
+      "path": "/",
+      "expires": 1811370945.44839,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sAccessToken",
+      "value": "eyJraWQiOiJkLTE3NzkzNjYzMTYxNDciLCJ0eXAiOiJKV1QiLCJ2ZXJzaW9uIjoiNSIsImFsZyI6IlJTMjU2In0.eyJpYXQiOjE3Nzk4MzQ5NDcsImV4cCI6MTc3OTgzODU0Nywic3ViIjoiZjY4MmE0NDctYWFhYy00MjBkLTlkOGQtZDI3Zjk5ZmU5NmNkIiwidElkIjoicHVibGljIiwicnN1YiI6ImY2ODJhNDQ3LWFhYWMtNDIwZC05ZDhkLWQyN2Y5OWZlOTZjZCIsInNlc3Npb25IYW5kbGUiOiIwMTBiZmE2Ni0zZDljLTRmNjEtODBlOC03MjcwZDU2ZjQ5NGIiLCJyZWZyZXNoVG9rZW5IYXNoMSI6IjVmOGM0NzE1NGM2N2UwY2YxZDI5YTY4ODYzOGVlYmE3Y2VkNDYwOTUwYTNiOGVkYzQ5OTAwOGJkY2RkMjc1NjAiLCJwYXJlbnRSZWZyZXNoVG9rZW5IYXNoMSI6bnVsbCwiYW50aUNzcmZUb2tlbiI6bnVsbCwiaXNzIjoiaHR0cDovL2xvY2FsaG9zdDozMDAxL2F1dGgifQ.Dh86gQ0nOQxyGpTeHrn7OTV6IwrU4T1tkSNJOLh92Lgev60sgAxGNA_WSAcpgaPnhXNNdlqeHKFC5txWDFk4zAvhD0Bf_EIjPIciAS0WxZhA0LvWUf3XLTPWMsBrLuT5U3M9lbZvDrg9SuQjI8OqHnDHz66ZbBGuLfdNuHKa7oGu3pI4o6CPXfdhtqKvlWF75vJpdLJ6QtXU6OLzXI5G2pMhwLJiIxgtPOZjvFi2j_4CYLHwVKS9npTnN58WoAW9uXJbz3AfPE-nXTqpWJXcgyglt5mDeKJr4JECqjUEQIO_FRfH8MaILIqySxSkTt6K74dOEF7RvOurRn3XqICJdA",
+      "domain": "uat-os.keychain.com",
+      "path": "/",
+      "expires": 1814394947.712988,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "st-last-access-token-update",
+      "value": "1779834947718",
+      "domain": "uat-os.keychain.com",
+      "path": "/",
+      "expires": 1814394947.718989,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sFrontToken",
+      "value": "eyJ1aWQiOiJmNjgyYTQ0Ny1hYWFjLTQyMGQtOWQ4ZC1kMjdmOTlmZTk2Y2QiLCJhdGUiOjE3Nzk4Mzg1NDcwMDAsInVwIjp7ImlhdCI6MTc3OTgzNDk0NywiZXhwIjoxNzc5ODM4NTQ3LCJzdWIiOiJmNjgyYTQ0Ny1hYWFjLTQyMGQtOWQ4ZC1kMjdmOTlmZTk2Y2QiLCJ0SWQiOiJwdWJsaWMiLCJyc3ViIjoiZjY4MmE0NDctYWFhYy00MjBkLTlkOGQtZDI3Zjk5ZmU5NmNkIiwic2Vzc2lvbkhhbmRsZSI6IjAxMGJmYTY2LTNkOWMtNGY2MS04MGU4LTcyNzBkNTZmNDk0YiIsInJlZnJlc2hUb2tlbkhhc2gxIjoiNWY4YzQ3MTU0YzY3ZTBjZjFkMjlhNjg4NjM4ZWViYTdjZWQ0NjA5NTBhM2I4ZWRjNDk5MDA4YmRjZGQyNzU2MCIsInBhcmVudFJlZnJlc2hUb2tlbkhhc2gxIjpudWxsLCJhbnRpQ3NyZlRva2VuIjpudWxsLCJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjMwMDEvYXV0aCJ9fQ==",
+      "domain": "uat-os.keychain.com",
+      "path": "/",
+      "expires": 1814394947.719296,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "requestId",
+      "value": "cdab9a95-6832-4751-83b2-a6a7b9fb2488",
+      "domain": "uat-os.keychain.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "li_sugr",
+      "value": "784ba2b4-d8e0-43e0-8041-4ba35233496d",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1787610950.614223,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ar_debug",
+      "value": "1",
+      "domain": "px.ads.linkedin.com",
+      "path": "/",
+      "expires": 1782464696.378423,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lidc",
+      "value": "\"b=OGST05:s=O:r=O:a=O:p=O:g=3619:u=1:x=1:i=1779834947:t=1779921347:v=2:sig=AQFPQb6RUD_kID5MzgC9LOP1zfBcqnU3\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1779921348.023958,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "UserMatchHistory",
+      "value": "AQItiqMjJcRPagAAAZ5mbgopKuUlIy6dqHJCkZSKjvq2c2ZEkIrUeQVWwip0VRcM2ohR0aVZ4b2Iyg",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1782426948.235946,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AnalyticsSyncHistory",
+      "value": "AQK-Hl4TyNbyggAAAZ5mbgopPV2Qdk45Nd5v_5FOev8P0GLSN1MQOzxde1GdlTQFfKcT7ioQPo7u1vwOIcimXQ",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1782426948.235959,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bcookie",
+      "value": "\"v=2&f01516d7-3bee-48fc-8010-5a1ad74e6609\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1811370951.614275,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bscookie",
+      "value": "\"v=1&20260526223548daf8be12-9364-4889-8cba-d91ef8b45159AQGANtmyigsFGaLoOpBxqgdH0LdxjKRE\"",
+      "domain": ".www.linkedin.com",
+      "path": "/",
+      "expires": 1811370949.501148,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "distinct_id",
+      "value": "da27446d-a8ba-4651-9309-53bd37000d1a",
+      "domain": "uat-os.keychain.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ph_phc_aMVsxnt1ZPMfFTZHY1kobCLVDAwR7UNuoEBpAayHJg2_posthog",
+      "value": "%7B%22distinct_id%22%3A%22019e666d-febe-7a64-9ad1-8022d028296a%22%2C%22%24sesid%22%3A%5B1779834949879%2C%22019e666d-febe-7a64-9ad1-80207ccd2c18%22%2C1779834945214%5D%7D",
+      "domain": ".keychain.com",
+      "path": "/",
+      "expires": 1811370950,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://uat-os.keychain.com",
+      "localStorage": [
+        {
+          "name": "__ph_opt_in_out_phc_aMVsxnt1ZPMfFTZHY1kobCLVDAwR7UNuoEBpAayHJg2",
+          "value": "1"
+        },
+        {
+          "name": "operator-mode-store",
+          "value": "{\"state\":{\"isOperatorMode\":null,\"orderIntakePurchaseOrder\":null,\"operatorTaskFilters\":{\"search\":\"\",\"selectedSources\":null,\"selectedStationIds\":null},\"isSwitchingOperator\":false},\"version\":0}"
+        },
+        {
+          "name": "ph_phc_aMVsxnt1ZPMfFTZHY1kobCLVDAwR7UNuoEBpAayHJg2_posthog",
+          "value": "{\"distinct_id\":\"019e666d-febe-7a64-9ad1-8022d028296a\",\"$sesid\":[1779834949879,\"019e666d-febe-7a64-9ad1-80207ccd2c18\",1779834945214],\"$configured_session_timeout_ms\":1800000,\"$client_session_props\":{\"sessionId\":\"019e666d-febe-7a64-9ad1-80207ccd2c18\",\"props\":{\"r\":\"$direct\",\"u\":\"https://uat-os.keychain.com/auth/verify?rid=passwordless&preAuthSessionId=60JJuE57bicfRdy9r1cZRwTqs7_b7m3Le7jLKmCfxiw&tenantId=public&userHash=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVhdC10ZXN0LW9zQGtleWNoYWluLmNvbSIsImlhdCI6MTc3OTgzNDk0Mn0.1T1OsG2yycnz36R1rdrhTEpqAOlJV9wx3NQ6OPNbG_E#qE3HL5LSd6gI9djift7DIw7sfcvsYGbQnHa5ar8Eaq4\"}},\"$device_id\":\"019e666d-febe-7a64-9ad1-8022d028296a\",\"$user_state\":\"anonymous\",\"$session_recording_enabled_server_side\":false,\"$session_recording_network_payload_capture\":{},\"$session_recording_canvas_recording\":{},\"$replay_sample_rate\":null,\"$replay_minimum_duration\":null,\"$autocapture_disabled_server_side\":false,\"$heatmaps_enabled_server_side\":false,\"$web_vitals_enabled_server_side\":false,\"$exception_capture_enabled_server_side\":false}"
+        },
+        {
+          "name": "li_adsId",
+          "value": "1d5518cc-67e6-41d0-b25c-68c20734097c"
+        }
+      ]
+    }
+  ]
+}

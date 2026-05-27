@@ -1,0 +1,286 @@
+{
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/playwright.config.ts": {
+    "mtime": 1779832748.468236,
+    "hash": "e35995c1111ea0e02cc4a78407ce0e14"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/temp/magiclink.ts": {
+    "mtime": 1779832748.4704056,
+    "hash": "2bc4973f5aad96af7e363f097cc7e77e"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/temp/execute-url-row.ts": {
+    "mtime": 1779832748.470239,
+    "hash": "62e858f5af8f836c52cc2bded1d3d64e"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/temp/run-ui-row.ts": {
+    "mtime": 1779832748.470566,
+    "hash": "bb1be043ab5801550766ae7b14be3d87"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/core/ui/browser.ts": {
+    "mtime": 1779832748.174602,
+    "hash": "3e39302306141cc229ee80fb7dbf70c3"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/core/types/index.ts": {
+    "mtime": 1779832748.1744466,
+    "hash": "e093a64af30de005b030b734be1f4c4e"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/core/config/index.ts": {
+    "mtime": 1779832748.174286,
+    "hash": "8fa26008c0e62ba4ba539531296e3e45"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/core/auth/magic-link-auth.ts": {
+    "mtime": 1779832748.1741202,
+    "hash": "61c2f47f8aa989ef98aca90f390395c6"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/core/utils/env-loader.ts": {
+    "mtime": 1779832748.1748838,
+    "hash": "e41d767ba81211ee662587c64acad1e0"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/core/utils/csv-parser.ts": {
+    "mtime": 1779832748.1747587,
+    "hash": "cd6d44e3fa945cc9638403b5846a6c05"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/core/api/client.ts": {
+    "mtime": 1779832748.173751,
+    "hash": "ef28170c9194d6509753b3531f520712"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/core/api/request-builder.ts": {
+    "mtime": 1779832748.1738908,
+    "hash": "ddf1dc6a2a79a60a3f665d2d9a5345ef"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/tests/os/inventory/test1.spec.ts": {
+    "mtime": 1779832748.4710648,
+    "hash": "03e2b42212d35c256a2709ad6c489371"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/tests/os/inventory/steps/test1.steps.ts": {
+    "mtime": 1779832748.4709027,
+    "hash": "7566d449a3048d4306489b6872116f3b"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/support/parameter-types.ts": {
+    "mtime": 1779832748.4700077,
+    "hash": "6e2c348bd69660fe31d01ab055aa72e5"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/ui/fixtures/auth-fixture.ts": {
+    "mtime": 1779832748.1942012,
+    "hash": "ef2fd883615bd7db5f8f5764868f2ce4"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/ui/pages/base-page.ts": {
+    "mtime": 1779832748.1943734,
+    "hash": "56201a4ec62a712c47f9329f7d940f6e"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/ui/pages/os/inventory/stock.page.ts": {
+    "mtime": 1779832748.1946208,
+    "hash": "4c205bbb13b0f8b736ef0516033ba3d5"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/data/builders/os/inventory/items.ts": {
+    "mtime": 1779832748.1918094,
+    "hash": "32982d2c437368f040cbd2ef8abea252"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/data/builders/os/inventory/index.ts": {
+    "mtime": 1779832748.1916857,
+    "hash": "e220b1a53d2803b85f3f7d3bf4a42803"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/data/pojo/os/inventory/items.ts": {
+    "mtime": 1779832748.1921852,
+    "hash": "93494021a2d947183a0dd0c6792d432f"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/data/pojo/os/inventory/lots.ts": {
+    "mtime": 1779832748.192307,
+    "hash": "dbc1789fe9755d7be119e2f0970bf598"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/data/pojo/os/inventory/warehouses.ts": {
+    "mtime": 1779832748.1925511,
+    "hash": "e6f9e475621c0ea258acd92926dc47df"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/data/pojo/os/inventory/stock.ts": {
+    "mtime": 1779832748.1924329,
+    "hash": "65546028e6706b175309617772f156e3"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/data/pojo/os/inventory/index.ts": {
+    "mtime": 1779832748.1920562,
+    "hash": "8a98653149c8a5a5d453a1c43f3e37ea"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/helpers/os/inventory/_headers.ts": {
+    "mtime": 1779832748.1927876,
+    "hash": "bda09339897ab9773d8ca646ad488065"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/helpers/os/inventory/lots.helper.ts": {
+    "mtime": 1779832748.193014,
+    "hash": "cf28b34d58baac5f6b41a48665f31f13"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/helpers/os/inventory/warehouses.helper.ts": {
+    "mtime": 1779832748.1932425,
+    "hash": "8359061d9a80d3ffbd9ee4e9432bff9e"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/helpers/os/inventory/items.helper.ts": {
+    "mtime": 1779832748.1929076,
+    "hash": "aa57d1f59959bcab1769aac68392f514"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/helpers/os/inventory/stock.helper.ts": {
+    "mtime": 1779832748.1931279,
+    "hash": "368d79e2a7066ccfb948728258fee407"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/services/os/inventory/stock.service.ts": {
+    "mtime": 1779832748.193718,
+    "hash": "44862251e0a1338b38870f91a31688af"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/services/os/inventory/warehouses.service.ts": {
+    "mtime": 1779832748.1938338,
+    "hash": "dc94afde01b712ac4ef7da5b057c2f0e"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/services/os/inventory/lots.service.ts": {
+    "mtime": 1779832748.1936095,
+    "hash": "d259863c5e8b85b82546290883884ec6"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/api/services/os/inventory/items.service.ts": {
+    "mtime": 1779832748.1934814,
+    "hash": "ac3a98614ec77e2f248989c077f0156c"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/lib/data/registry.ts": {
+    "mtime": 1779832748.1940002,
+    "hash": "7f9972ad72eae73bf766703ea33cc7aa"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/src/execute-row.ts": {
+    "mtime": 1779832748.4692671,
+    "hash": "8ae8c634847bb2c832ad4379f42885d0"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/src/execute-ui-row.ts": {
+    "mtime": 1779832748.4696434,
+    "hash": "73a4b9d25849d8b9c034880c71801818"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/src/index.ts": {
+    "mtime": 1779832748.469785,
+    "hash": "7297e62ee363a56691e453b66536b63e"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/CLAUDE.md": {
+    "mtime": 1779832748.1735516,
+    "hash": "38788001ee6be58090b17e20b922b283"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/fixture-data.md": {
+    "mtime": 1779832748.178885,
+    "hash": "f10356bf442493e8abe76de042fb8718"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/api-test.md": {
+    "mtime": 1779832748.1779928,
+    "hash": "06c586851c1420c405b65fcea1d462fb"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/architecture.md": {
+    "mtime": 1779832748.1782017,
+    "hash": "42ecbfc67a4055d0aea33d8bdb039860"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/step.md": {
+    "mtime": 1779832748.1805768,
+    "hash": "d254a6638c17a4d548da120ec7a5d9f6"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/ui-test.md": {
+    "mtime": 1779832748.180967,
+    "hash": "26f35680d5de89ccb320262bb670e9ef"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/new01-feature.md": {
+    "mtime": 1779832748.1794167,
+    "hash": "d732471320a9c7880f1ab40221a72672"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/api-extract.md": {
+    "mtime": 1779832748.1778219,
+    "hash": "182f2116ae1dd39eb79ab574678fb162"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/find-ui.md": {
+    "mtime": 1779832748.1787298,
+    "hash": "c7ad3a736bb548a30259a2a40b27cc2f"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/data.md": {
+    "mtime": 1779832748.1784394,
+    "hash": "d0e1be9bae6111d386b0ec758782cb4f"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/find-api.md": {
+    "mtime": 1779832748.1785502,
+    "hash": "3eef32209ee9da81fd6710dea83d174a"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/new02-step-validate.md": {
+    "mtime": 1779832748.1795328,
+    "hash": "a877049410922b77bd9547fb1e931682"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/build-code.md": {
+    "mtime": 1779832748.1783302,
+    "hash": "796fb811ead16c2bca83e17fba16bf33"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/fixture.md": {
+    "mtime": 1779832748.1790247,
+    "hash": "f48803999542cc203afc031bca7f7170"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/ui-selectors.md": {
+    "mtime": 1779832748.180831,
+    "hash": "dc460d4e5805ac1f3bc3afd06e4c8b25"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/step-validate.md": {
+    "mtime": 1779832748.1804593,
+    "hash": "e236fce01303f1d0643c65dbb38f4b43"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/gherkin.md": {
+    "mtime": 1779832748.179183,
+    "hash": "b88f9f6ac93b981994ba88498ba34505"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/step-diff.md": {
+    "mtime": 1779832748.1803305,
+    "hash": "cdc585ffc6c43f49d8e06189c91f970a"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/hook.md": {
+    "mtime": 1779832748.179294,
+    "hash": "19eb15e86904930d00875a6755e2e94b"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/os.md": {
+    "mtime": 1779832748.1802037,
+    "hash": "523c1e91d0586a3a8d9242e7dc300e9f"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/test.md": {
+    "mtime": 1779832748.180712,
+    "hash": "a9252cf82791234e9632badea7ff7216"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/new04-find-ui.md": {
+    "mtime": 1779832748.1799774,
+    "hash": "dc8681072137f47b3feb263c607ea3a4"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/new05-find-api.md": {
+    "mtime": 1779832748.1800942,
+    "hash": "d293466eac3ccd885131ceaa9406b6e6"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/docs/new03-step-diff.md": {
+    "mtime": 1779832748.1796577,
+    "hash": "25da12a7d2939dc99aea539a47dc4f8e"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/logs/step-changes.md": {
+    "mtime": 1779832748.1948295,
+    "hash": "ffc8777e271659dc17a33dfd25353650"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/learnings/structural-validation-gaps.md": {
+    "mtime": 1779832748.1911821,
+    "hash": "d9fb834626fcca336796f78a66244bea"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/learnings/ui-extraction-gaps.md": {
+    "mtime": 1779832748.1913216,
+    "hash": "ce792b55e0168471389275405ebdefbc"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/learnings/api-extraction-patterns.md": {
+    "mtime": 1779832748.1908271,
+    "hash": "d831b871c735a48f3295b67107beb68e"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/learnings/parameter-types-documentation-gap.md": {
+    "mtime": 1779832748.191007,
+    "hash": "dfefe78412cc0bbdbf5519eae176da35"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/intermediate/inventory-operations/selectors-registry.md": {
+    "mtime": 1779832748.1893687,
+    "hash": "611629c2b45410a4273455099936f255"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/intermediate/inventory-operations/logs/standardization-plan.md": {
+    "mtime": 1779832748.1888683,
+    "hash": "1ccd84cb309e195e905e6ced820af7f8"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/intermediate/inventory-operations/logs/step-change.md": {
+    "mtime": 1779833970.8782437,
+    "hash": "e1766a779433fcad255d933ab6122ed7"
+  },
+  "/Users/vickybiswas/.cline/worktrees/c2d58/keychain-e2egen/intermediate/inventory-operations/logs/step-changes.md": {
+    "mtime": 1779832748.1892142,
+    "hash": "0e69ea4d8b3f5a68815f120fbe4178c0"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/temp/magiclink.ts": {
+    "mtime": 1779809895.0408375,
+    "hash": "2bc4973f5aad96af7e363f097cc7e77e"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/temp/execute-url-row.ts": {
+    "mtime": 1779809895.0406735,
+    "hash": "62e858f5af8f836c52cc2bded1d3d64e"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/temp/run-ui-row.ts": {
+    "mtime": 1779809895.0409884,
+    "hash": "bb1be043ab5801550766ae7b14be3d87"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/src/execute-row.ts": {
+    "mtime": 1779809895.039829,
+    "hash": "7346312995429c8f8b215a206e4589b3"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/src/execute-ui-row.ts": {
+    "mtime": 1779810589.7772417,
+    "hash": "2d7adff8102eeaaf172a1723127ba90a"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/src/index.ts": {
+    "mtime": 1779810673.6476355,
+    "hash": "6d6d8a995e0def47f618f052fa32dd96"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/src/ui/browser.ts": {
+    "mtime": 1779810523.0253274,
+    "hash": "3e39302306141cc229ee80fb7dbf70c3"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/src/types/index.ts": {
+    "mtime": 1779810257.9156747,
+    "hash": "e093a64af30de005b030b734be1f4c4e"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/src/config/index.ts": {
+    "mtime": 1779810272.965887,
+    "hash": "8fa26008c0e62ba4ba539531296e3e45"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/src/auth/magic-link-auth.ts": {
+    "mtime": 1779810320.429097,
+    "hash": "8413525a510c5305ecf0a81170acd914"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/src/utils/env-loader.ts": {
+    "mtime": 1779810700.2203696,
+    "hash": "e41d767ba81211ee662587c64acad1e0"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/src/utils/csv-parser.ts": {
+    "mtime": 1779809895.0403423,
+    "hash": "cd6d44e3fa945cc9638403b5846a6c05"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/src/api/client.ts": {
+    "mtime": 1779809895.0389748,
+    "hash": "ef28170c9194d6509753b3531f520712"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/src/api/request-builder.ts": {
+    "mtime": 1779809895.0391757,
+    "hash": "52e032e62ab17b89e679572aca9cd9d3"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/CLAUDE.md": {
+    "mtime": 1779809895.0296583,
+    "hash": "38788001ee6be58090b17e20b922b283"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/fixture-data.md": {
+    "mtime": 1779809895.0330365,
+    "hash": "f10356bf442493e8abe76de042fb8718"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/api-test.md": {
+    "mtime": 1779809895.0322294,
+    "hash": "628e12adff39bb1aa167c5d4d89cc5c3"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/architecture.md": {
+    "mtime": 1779809895.0324483,
+    "hash": "3b75b147f29578300008192bcf2ddee4"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/step.md": {
+    "mtime": 1779809895.033935,
+    "hash": "d254a6638c17a4d548da120ec7a5d9f6"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/ui-test.md": {
+    "mtime": 1779809895.034414,
+    "hash": "26f35680d5de89ccb320262bb670e9ef"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/api-extract.md": {
+    "mtime": 1779809895.0320618,
+    "hash": "182f2116ae1dd39eb79ab574678fb162"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/find-ui.md": {
+    "mtime": 1779809895.032864,
+    "hash": "c7ad3a736bb548a30259a2a40b27cc2f"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/data.md": {
+    "mtime": 1779809895.0325818,
+    "hash": "d0e1be9bae6111d386b0ec758782cb4f"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/find-api.md": {
+    "mtime": 1779809895.0327005,
+    "hash": "3eef32209ee9da81fd6710dea83d174a"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/fixture.md": {
+    "mtime": 1779809895.0331619,
+    "hash": "f48803999542cc203afc031bca7f7170"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/step-validate.md": {
+    "mtime": 1779809895.0338063,
+    "hash": "e236fce01303f1d0643c65dbb38f4b43"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/gherkin.md": {
+    "mtime": 1779809895.033327,
+    "hash": "b88f9f6ac93b981994ba88498ba34505"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/step-diff.md": {
+    "mtime": 1779809895.0336761,
+    "hash": "789d51c74fc25c32c9c2e2247e8a5ada"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/hook.md": {
+    "mtime": 1779809895.033441,
+    "hash": "19eb15e86904930d00875a6755e2e94b"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/os.md": {
+    "mtime": 1779809895.0335565,
+    "hash": "523c1e91d0586a3a8d9242e7dc300e9f"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/docs/test.md": {
+    "mtime": 1779809895.03429,
+    "hash": "a9252cf82791234e9632badea7ff7216"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/logs/step-changes.md": {
+    "mtime": 1779809895.038514,
+    "hash": "ffc8777e271659dc17a33dfd25353650"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/learnings/structural-validation-gaps.md": {
+    "mtime": 1779809895.0381756,
+    "hash": "d9fb834626fcca336796f78a66244bea"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/learnings/ui-extraction-gaps.md": {
+    "mtime": 1779809895.038315,
+    "hash": "ce792b55e0168471389275405ebdefbc"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/learnings/api-extraction-patterns.md": {
+    "mtime": 1779809895.0378647,
+    "hash": "d831b871c735a48f3295b67107beb68e"
+  },
+  "/Users/vickybiswas/.cline/worktrees/10400/keychain-e2egen/learnings/parameter-types-documentation-gap.md": {
+    "mtime": 1779809895.0380216,
+    "hash": "dfefe78412cc0bbdbf5519eae176da35"
+  }
+}

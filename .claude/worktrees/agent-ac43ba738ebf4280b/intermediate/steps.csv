@@ -1,0 +1,17 @@
+ID,Keyword,Canonical,Similar to,Domain,Parameters,Shape,Regex
+G-01,Given,I am authenticated as a {actorRole},I am authenticated as a Manufacturer,inventory,{actorRole},Parameterized,^I am authenticated as a (.+)$
+G-02,Given,the {moduleName} module is open,the Inventory module is open,inventory,{moduleName},Parameterized,^the (.+) module is open$
+G-03,Given,at least {int} items of types {itemTypes} exist,at least 3 items of types Raw Material; Packaging; and Finished Goods exist,inventory,{int};{itemTypes},Parameterized,^at least (\d+) items? of types? (.+) exist$
+W-01,When,I navigate to {moduleName} and open the {pageName} page,I navigate to Inventory and open the Stock page,inventory,{moduleName};{pageName},Parameterized,^I navigate to (.+) and open the (.+) page$
+W-02,When,I click each tab in the following list,I click each tab in the following list,inventory,,DataTable,^I click each tab in the following list$
+W-03,When,I type {itemName} in the {fieldName} field,I type an item name in the "Search inventory items" field,inventory,{itemName};{fieldName},Parameterized,^I type (.+) in the "(.+)" field$
+W-04,When,I clear the search and type a name that does not exist in {domain},I clear the search and type a name that does not exist in inventory,inventory,{domain},Parameterized,^I clear the search and type a name that does not exist in (.+)$
+W-05,When,I click the {dropdownName} dropdown and select {selectionType},I click the "All Facilities" dropdown and select a specific facility,inventory,{dropdownName};{selectionType},Parameterized,^I click the "(.+)" dropdown and select (.+)$
+W-06,When,I click the expand arrow next to the {itemReference},I click the expand arrow next to the item,inventory,{itemReference},Parameterized,^I click the expand arrow next to the (.+)$
+T-01,Then,the following columns are visible,the following columns are visible,inventory,,DataTable,^the following columns are visible$
+T-02,Then,each {tabCategory} shows only items of the {itemFilterType},each tab shows only items of the corresponding type,inventory,{tabCategory};{itemFilterType},Parameterized,^each (.+) shows only items of the (.+)$
+T-03,Then,the {tabIdentifier} tab shows every item,the "All" tab shows every item,inventory,{tabIdentifier},Parameterized,^the "(.+)" tab shows every item$
+T-04,Then,the list filters in real-time to show only {filterCriteria},the list filters in real-time to show only matching items,inventory,{filterCriteria},Parameterized,^the list filters in real-time to show only (.+)$
+T-05,Then,an empty state is shown with a {emptyStateMessage},an empty state is shown with a no results found message,inventory,{emptyStateMessage},Parameterized,^an empty state is shown with a (.+) message$
+T-06,Then,the list updates to show only items {filterCondition},the list updates to show only items belonging to the selected facility,inventory,{filterCondition},Parameterized,^the list updates to show only items (.+)$
+T-07,Then,the lots are listed under the {itemReference} showing {columnList},the lots are listed under the item showing lot number; type; status; on-hand; available; and other columns,inventory,{itemReference};{columnList},Parameterized,^the lots are listed under the (.+) showing (.+)$

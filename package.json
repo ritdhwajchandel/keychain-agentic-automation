@@ -1,0 +1,29 @@
+{
+  "name": "keychain-e2e2-ui-runner",
+  "version": "1.0.0",
+  "description": "UI row executor for Keychain E2E tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "run:ui": "npx tsx run-ui-row.ts",
+    "run:ui:row": "npx tsx run-ui-row.ts",
+    "run:api:row": "npx tsx execute-url-row.ts",
+    "run:api:rows": "bash test-all-api-rows.sh"
+  },
+  "exports": {
+    ".": "./run-ui-row.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "@types/node": "^20.10.6",
+    "tsx": "^4.22.3",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.16.1"
+  }
+}
